@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\Gyakorlati_munka_Szondi Zsiga\Gyakorlati_munka_Szondi Zsiga\bin\Debug\Gyakorlati_munka_Szondi Zsiga.exe.config
+C:\Users\tanulo\source\repos\Gyakorlati_munka_Szondi Zsiga\Gyakorlati_munka_Szondi Zsiga\bin\Debug\Gyakorlati_munka_Szondi Zsiga.exe
+C:\Users\tanulo\source\repos\Gyakorlati_munka_Szondi Zsiga\Gyakorlati_munka_Szondi Zsiga\bin\Debug\Gyakorlati_munka_Szondi Zsiga.pdb
+C:\Users\tanulo\source\repos\Gyakorlati_munka_Szondi Zsiga\Gyakorlati_munka_Szondi Zsiga\obj\Debug\Gyakorlati_munka_Szondi Zsiga.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\Gyakorlati_munka_Szondi Zsiga\Gyakorlati_munka_Szondi Zsiga\obj\Debug\Gyakorlati_munka_Szondi Zsiga.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Gyakorlati_munka_Szondi Zsiga\Gyakorlati_munka_Szondi Zsiga\obj\Debug\Gyakorlati_munka_Szondi Zsiga.exe
+C:\Users\tanulo\source\repos\Gyakorlati_munka_Szondi Zsiga\Gyakorlati_munka_Szondi Zsiga\obj\Debug\Gyakorlati_munka_Szondi Zsiga.pdb
